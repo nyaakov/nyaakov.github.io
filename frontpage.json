@@ -36,6 +36,13 @@
   ],
   "picks": [
     {
+      "id": "gpt",
+      "url": "https://www.google.com/search?q=bitcoin+price&rlz=1C1MMCH_enUS1176US1176&oq=&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7Mg0IARAAGIMBGLEDGIAEMgYIAhBFGDsyBggDEEUYOTINCAQQABiDARixAxiABDIGCAUQRRg9MgYIBhBFGD0yBggHEEUYPdIBCDEyMThqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8",
+      "comment": "correction incoming!",
+      "title": "bitcoin price - Google Search",
+      "added": "2026-12-06T17:32:32.908Z"
+    },
+    {
       "id": "ccm",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "comment": "It's so over for math",
