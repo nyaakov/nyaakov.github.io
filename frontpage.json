@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "site": {
+    "title": "my page",
+    "tagline": "",
+    "author": "",
+    "url": "",
+    "refreshMinutes": 10,
+    "inbox": {
+      "perFeed": 20,
+      "maxItems": 500,
+      "maxAgeDays": 14
+    }
+  },
+  "follows": [
+    {
+      "url": "https://hnrss.org/frontpage",
+      "title": "Hacker News"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "title": "BBC News: World"
+    },
+    {
+      "url": "https://feeds.npr.org/1001/rss.xml",
+      "title": "NPR News"
+    },
+    {
+      "url": "https://www.theguardian.com/world/rss",
+      "title": "The Guardian: World"
+    },
+    {
+      "url": "https://www.theverge.com/rss/index.xml",
+      "title": "The Verge"
+    }
+  ],
+  "picks": [
+    {
+      "id": "zpr",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+      "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened",
+      "source": "World news | The Guardian",
+      "sourceUrl": "https://www.theguardian.com/world/rss",
+      "headline": "he's in troubleeeeee",
+      "added": "2026-12-02T03:12:03.075Z"
+    }
+  ]
+}
