@@ -36,6 +36,16 @@
   ],
   "picks": [
     {
+      "id": "ccm",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "comment": "It's so over for math",
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "description": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 222 # Comments: 32",
+      "source": "Hacker News: Front Page",
+      "sourceUrl": "https://hnrss.org/frontpage",
+      "added": "2026-12-06T17:18:07.847Z"
+    },
+    {
       "id": "hwt",
       "url": "https://www.openbridge.no/",
       "comment": "cool. another standard.",
