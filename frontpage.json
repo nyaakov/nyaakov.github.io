@@ -18,10 +18,6 @@
       "title": "Hacker News"
     },
     {
-      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "title": "BBC News: World"
-    },
-    {
       "url": "https://feeds.npr.org/1001/rss.xml",
       "title": "NPR News"
     },
