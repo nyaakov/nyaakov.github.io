@@ -14,10 +14,6 @@
   },
   "follows": [
     {
-      "url": "https://hnrss.org/frontpage",
-      "title": "Hacker News"
-    },
-    {
       "url": "https://www.thefp.com/"
     }
   ],
